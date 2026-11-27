@@ -1,0 +1,34 @@
+CoinVision CNN baseline
+Device: CPU
+Metadata: C:\Users\goatm\OneDrive\Desktop\! CoinVision - RCOS\CoinVision\datasets\US Coins - Kaggle\metadata.csv
+Splits: C:\Users\goatm\OneDrive\Desktop\! CoinVision - RCOS\CoinVision\datasets\US Coins - Kaggle\split - seed=2.csv
+Train     : 2,149 images | {'Nickel': 712, 'Penny': 864, 'Quarter': 573}
+Validation: 461 images | {'Nickel': 153, 'Penny': 185, 'Quarter': 123}
+Test      : 459 images | {'Nickel': 152, 'Penny': 185, 'Quarter': 122}
+Epoch 01/15 | train loss 0.6281, acc 0.7431 | val loss 0.6714, acc 0.7397
+Epoch 02/15 | train loss 0.4862, acc 0.8246 | val loss 0.5538, acc 0.7939
+Epoch 03/15 | train loss 0.3769, acc 0.8716 | val loss 0.4169, acc 0.8395
+Epoch 04/15 | train loss 0.3450, acc 0.8781 | val loss 0.8081, acc 0.6920
+Epoch 05/15 | train loss 0.3300, acc 0.8818 | val loss 0.3987, acc 0.8720
+Epoch 06/15 | train loss 0.2874, acc 0.8962 | val loss 0.2235, acc 0.9111
+Epoch 07/15 | train loss 0.2623, acc 0.9041 | val loss 0.8663, acc 0.7072
+Epoch 08/15 | train loss 0.2602, acc 0.8990 | val loss 0.2144, acc 0.9176
+Epoch 09/15 | train loss 0.2151, acc 0.9186 | val loss 0.3545, acc 0.8655
+Epoch 10/15 | train loss 0.2575, acc 0.9041 | val loss 0.2308, acc 0.9197
+Epoch 11/15 | train loss 0.2303, acc 0.9195 | val loss 0.5962, acc 0.8048
+Epoch 12/15 | train loss 0.2141, acc 0.9297 | val loss 0.2179, acc 0.9306
+Epoch 13/15 | train loss 0.1636, acc 0.9446 | val loss 0.3571, acc 0.8980
+Epoch 14/15 | train loss 0.1800, acc 0.9349 | val loss 0.2327, acc 0.9154
+Epoch 15/15 | train loss 0.2000, acc 0.9311 | val loss 0.2767, acc 0.9002
+
+Final test results (best validation checkpoint)
+Test loss: 0.1699
+Test accuracy: 0.9608
+Confusion matrix (rows=actual, columns=predicted):
+                Penny    Nickel   Quarter
+       Penny      183         1         1
+      Nickel        7       142         3
+     Quarter        2         4       116
+
+ANALYSIS:
+With this model's accuracy reaching 96%, I think I can say with a fair amount of certainty that the post-pruning model falls within a similar range to that of the model pre-pruning. I still do not believe that this model is any better at within-dataset testing, but I at least have evidence showing now that it is likely not any worse either. 

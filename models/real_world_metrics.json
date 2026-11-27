@@ -2,8 +2,8 @@
   "checkpoint": "C:\\Users\\goatm\\OneDrive\\Desktop\\! CoinVision - RCOS\\CoinVision\\models\\coin_classifier_seed1.pth",
   "image_size": 512,
   "evaluation_resize_to": [
-    224,
-    224
+    280,
+    280
   ],
   "classes": [
     "Penny",
@@ -16,8 +16,8 @@
   "confusion_matrix_rows_actual_columns_predicted": [
     [
       2,
-      3,
-      11
+      2,
+      12
     ],
     [
       0,
@@ -41,7 +41,7 @@
       "correct": 14,
       "total": 14,
       "accuracy": 1.0,
-      "precision": 0.42424242424242425
+      "precision": 0.4375
     },
     "Quarter": {
       "correct": 0,
