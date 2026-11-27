@@ -29,11 +29,11 @@ IMAGE_ROOT = (
     / "coins"
 )
 
-DEFAULT_CHECKPOINT = MODEL_DIR / "coin_classifier_seed77.pth"
+DEFAULT_CHECKPOINT = MODEL_DIR / "coin_classifier_seed1.pth"
 
 # Every input image is resized to this square dimension before inference.
 # Images are only resized in memory, not computer files
-IMAGE_RESIZE_TO = 224
+IMAGE_RESIZE_TO = 280
 
 OUTPUT_CSV = MODEL_DIR / "real_world_predictions.csv"
 OUTPUT_JSON = MODEL_DIR / "real_world_metrics.json"
