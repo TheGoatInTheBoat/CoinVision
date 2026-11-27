@@ -25,8 +25,7 @@ COIN_FOLDERS = {
 }
 
 IMAGE_EXTENSIONS = {
-    ".jpg", ".jpeg", ".png", ".bmp",
-    ".tif", ".tiff", ".webp"
+    ".jpg", ".jpeg", ".png", ".webp"
 }
 
 

@@ -25,9 +25,9 @@ BACKGROUNDS_DIR = (
 
 # Coin denomination folders
 COIN_FOLDERS = [
-    "Lincoln Cents, 1909-Date SIZE=512",
-    "Washington Quarters, 1932-1998 SIZE=512",
-    "Jefferson Nickels, 1938-Date SIZE=512",
+    "Lincoln Cents, 1909-Date SIZE=512 Cleaned",
+    "Washington Quarters, 1932-1998 SIZE=512 Cleaned",
+    "Jefferson Nickels, 1938-Date SIZE=512 Cleaned",
 ]
 
 # Output folder suffix
