@@ -1,5 +1,5 @@
 {
-  "checkpoint": "C:\\Users\\goatm\\OneDrive\\Desktop\\! CoinVision - RCOS\\CoinVision\\models\\coin_classifier_seed103.pth",
+  "checkpoint": "C:\\Users\\goatm\\OneDrive\\Desktop\\! CoinVision - RCOS\\CoinVision\\models\\coin_classifier_seed104.pth",
   "image_size": 280,
   "evaluation_resize_to": [
     280,
@@ -11,43 +11,43 @@
     "Quarter"
   ],
   "total_images": 46,
-  "correct_predictions": 15,
-  "accuracy": 0.32608695652173914,
+  "correct_predictions": 18,
+  "accuracy": 0.391304347826087,
   "confusion_matrix_rows_actual_columns_predicted": [
     [
-      1,
-      0,
-      15
+      4,
+      12,
+      0
     ],
     [
       0,
-      13,
-      1
+      14,
+      0
     ],
     [
       0,
-      15,
-      1
+      16,
+      0
     ]
   ],
   "per_class": {
     "Penny": {
-      "correct": 1,
+      "correct": 4,
       "total": 16,
-      "accuracy": 0.0625,
+      "accuracy": 0.25,
       "precision": 1.0
     },
     "Nickel": {
-      "correct": 13,
+      "correct": 14,
       "total": 14,
-      "accuracy": 0.9285714285714286,
-      "precision": 0.4642857142857143
+      "accuracy": 1.0,
+      "precision": 0.3333333333333333
     },
     "Quarter": {
-      "correct": 1,
+      "correct": 0,
       "total": 16,
-      "accuracy": 0.0625,
-      "precision": 0.058823529411764705
+      "accuracy": 0.0,
+      "precision": null
     }
   },
   "note": "Obverse and reverse images from the same physical coin are paired observations, not independent coins."
