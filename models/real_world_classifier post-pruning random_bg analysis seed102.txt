@@ -1,0 +1,72 @@
+=== CHECKPOINT METADATA ===
+Checkpoint keys: dict_keys(['model_state_dict', 'classes', 'image_size', 'seed', 'epoch', 'validation_accuracy'])
+Saved classes: ['Penny', 'Nickel', 'Quarter']
+Saved image size: 280
+CoinVision real-world evaluation
+Device: cpu
+Checkpoint: C:\Users\goatm\OneDrive\Desktop\! CoinVision - RCOS\CoinVision\models\coin_classifier_seed102.pth
+Training image size: 280 x 280
+Evaluation resize: 280 x 280
+Image directory: C:\Users\goatm\OneDrive\Desktop\! CoinVision - RCOS\CoinVision\datasets\US Coins - Local\coins
+Images found: 46
+WRONG   | Actual: Penny   | Predicted: Nickel  | Confidence: 60.6% | Pennies - manual zoom\p1-obv-1998-mint=D.jpeg
+WRONG   | Actual: Penny   | Predicted: Quarter | Confidence: 76.7% | Pennies - manual zoom\p1-rev-1998-mint=D.jpeg
+CORRECT | Actual: Penny   | Predicted: Penny   | Confidence: 47.1% | Pennies - manual zoom\p2-obv-1992-mint=X.jpeg
+WRONG   | Actual: Penny   | Predicted: Quarter | Confidence: 96.9% | Pennies - manual zoom\p2-rev-1992-mint=X.jpeg
+WRONG   | Actual: Penny   | Predicted: Quarter | Confidence: 47.3% | Pennies - manual zoom\p3-obv-2001-mint=X.jpeg
+WRONG   | Actual: Penny   | Predicted: Quarter | Confidence: 54.2% | Pennies - manual zoom\p3-rev-2001-mint=X.jpeg
+WRONG   | Actual: Penny   | Predicted: Nickel  | Confidence: 74.9% | Pennies - manual zoom\p4-obv-1980-mint=X.jpeg
+WRONG   | Actual: Penny   | Predicted: Quarter | Confidence: 61.5% | Pennies - manual zoom\p4-rev-1980-mint=X.jpeg
+WRONG   | Actual: Penny   | Predicted: Quarter | Confidence: 73.2% | Pennies - manual zoom\p5-obv-2015-mint=X.jpeg
+WRONG   | Actual: Penny   | Predicted: Quarter | Confidence: 73.8% | Pennies - manual zoom\p5-rev-2015-mint=X.jpeg
+WRONG   | Actual: Penny   | Predicted: Quarter | Confidence: 56.2% | Pennies - manual zoom\p6-obv-1998-mint=X.jpeg
+WRONG   | Actual: Penny   | Predicted: Quarter | Confidence: 91.6% | Pennies - manual zoom\p6-rev-1998-mint=X.jpeg
+WRONG   | Actual: Penny   | Predicted: Nickel  | Confidence: 69.1% | Pennies - manual zoom\p7-obv-1981-mint=X.jpeg
+WRONG   | Actual: Penny   | Predicted: Nickel  | Confidence: 77.7% | Pennies - manual zoom\p7-rev-1981-mint=X.jpeg
+WRONG   | Actual: Penny   | Predicted: Nickel  | Confidence: 74.4% | Pennies - manual zoom\p8-obv-1995-mint=X.jpeg
+WRONG   | Actual: Penny   | Predicted: Nickel  | Confidence: 95.6% | Pennies - manual zoom\p8-rev-1995-mint=X.jpeg
+CORRECT | Actual: Nickel  | Predicted: Nickel  | Confidence: 99.5% | Nickels - manual zoom\n1-obv-2018-mint=P.jpeg
+CORRECT | Actual: Nickel  | Predicted: Nickel  | Confidence: 99.8% | Nickels - manual zoom\n1-rev-2018-mint=P.jpeg
+CORRECT | Actual: Nickel  | Predicted: Nickel  | Confidence: 97.6% | Nickels - manual zoom\n2-obv-2018-mint=P.jpeg
+CORRECT | Actual: Nickel  | Predicted: Nickel  | Confidence: 87.2% | Nickels - manual zoom\n2-rev-2018-mint=P.jpeg
+CORRECT | Actual: Nickel  | Predicted: Nickel  | Confidence: 97.4% | Nickels - manual zoom\n3-obv-2017-mint=P.jpeg
+CORRECT | Actual: Nickel  | Predicted: Nickel  | Confidence: 99.3% | Nickels - manual zoom\n3-rev-2017-mint=P.jpeg
+CORRECT | Actual: Nickel  | Predicted: Nickel  | Confidence: 99.7% | Nickels - manual zoom\n4-obv-1990-mint=P.jpeg
+CORRECT | Actual: Nickel  | Predicted: Nickel  | Confidence: 99.6% | Nickels - manual zoom\n4-rev-1990-mint=P.jpeg
+CORRECT | Actual: Nickel  | Predicted: Nickel  | Confidence: 98.6% | Nickels - manual zoom\n5-obv-1995-mint=P.jpeg
+CORRECT | Actual: Nickel  | Predicted: Nickel  | Confidence: 99.6% | Nickels - manual zoom\n5-rev-1995-mint=P.jpeg
+CORRECT | Actual: Nickel  | Predicted: Nickel  | Confidence: 99.5% | Nickels - manual zoom\n6-obv-2003-mint=P.jpeg
+CORRECT | Actual: Nickel  | Predicted: Nickel  | Confidence: 99.5% | Nickels - manual zoom\n6-rev-2003-mint=P.jpeg
+CORRECT | Actual: Nickel  | Predicted: Nickel  | Confidence: 99.2% | Nickels - manual zoom\n7-obv-1993-mint=D.jpeg
+CORRECT | Actual: Nickel  | Predicted: Nickel  | Confidence: 99.8% | Nickels - manual zoom\n7-rev-1993-mint=D.jpeg
+WRONG   | Actual: Quarter | Predicted: Nickel  | Confidence: 98.7% | Quarters - manual zoom\q1-obv-2006-mint=D.jpeg
+WRONG   | Actual: Quarter | Predicted: Nickel  | Confidence: 97.5% | Quarters - manual zoom\q1-rev-2006-mint=D.jpeg
+WRONG   | Actual: Quarter | Predicted: Nickel  | Confidence: 98.4% | Quarters - manual zoom\q2-obv-1973-mint=X.jpeg
+WRONG   | Actual: Quarter | Predicted: Nickel  | Confidence: 99.9% | Quarters - manual zoom\q2-rev-1973-mint=X.jpeg
+WRONG   | Actual: Quarter | Predicted: Nickel  | Confidence: 96.6% | Quarters - manual zoom\q3-obv-2021-mint=P.jpeg
+WRONG   | Actual: Quarter | Predicted: Nickel  | Confidence: 99.5% | Quarters - manual zoom\q3-rev-2021-mint=P.jpeg
+WRONG   | Actual: Quarter | Predicted: Nickel  | Confidence: 99.2% | Quarters - manual zoom\q4-obv-2002-mint=P.jpeg
+WRONG   | Actual: Quarter | Predicted: Nickel  | Confidence: 99.4% | Quarters - manual zoom\q4-rev-2002-mint=P.jpeg
+WRONG   | Actual: Quarter | Predicted: Nickel  | Confidence: 96.2% | Quarters - manual zoom\q5-obv-2020-mint=P.jpeg
+WRONG   | Actual: Quarter | Predicted: Nickel  | Confidence: 99.3% | Quarters - manual zoom\q5-rev-2020-mint=P.jpeg
+WRONG   | Actual: Quarter | Predicted: Nickel  | Confidence: 95.4% | Quarters - manual zoom\q6-obv-1989-mint=P.jpeg
+WRONG   | Actual: Quarter | Predicted: Nickel  | Confidence: 80.3% | Quarters - manual zoom\q6-rev-1989-mint=P.jpeg
+WRONG   | Actual: Quarter | Predicted: Nickel  | Confidence: 79.2% | Quarters - manual zoom\q7-obv-1966-mint=X.jpeg
+WRONG   | Actual: Quarter | Predicted: Nickel  | Confidence: 95.1% | Quarters - manual zoom\q7-rev-1966-mint=X.jpeg
+WRONG   | Actual: Quarter | Predicted: Nickel  | Confidence: 98.6% | Quarters - manual zoom\q8-obv-2005-mint=P.jpeg
+WRONG   | Actual: Quarter | Predicted: Nickel  | Confidence: 98.2% | Quarters - manual zoom\q8-rev-2005-mint=P.jpeg
+
+=== REAL-WORLD RESULTS ===
+Correct: 15/46
+Accuracy: 32.61%
+
+Per-denomination results:
+  Penny  : 1/16 (6.25%)
+  Nickel : 14/14 (100.00%)
+  Quarter: 0/16 (0.00%)
+
+Confusion matrix (rows=actual, columns=predicted):
+                Penny    Nickel   Quarter
+       Penny        1         6         9
+      Nickel        0        14         0
+     Quarter        0        16         0

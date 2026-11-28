@@ -29,7 +29,7 @@ IMAGE_ROOT = (
     / "coins"
 )
 
-DEFAULT_CHECKPOINT = MODEL_DIR / "coin_classifier_seed101.pth"
+DEFAULT_CHECKPOINT = MODEL_DIR / "coin_classifier_seed102.pth"
 
 # Every input image is resized to this square dimension before inference.
 # Images are only resized in memory, not computer files

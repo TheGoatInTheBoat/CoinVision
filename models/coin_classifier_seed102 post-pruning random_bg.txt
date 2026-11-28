@@ -1,0 +1,31 @@
+CoinVision CNN baseline
+Device: CPU
+Metadata: C:\Users\goatm\OneDrive\Desktop\! CoinVision - RCOS\CoinVision\datasets\US Coins - Kaggle\metadata.csv
+Splits: C:\Users\goatm\OneDrive\Desktop\! CoinVision - RCOS\CoinVision\datasets\US Coins - Kaggle\split - seed=102.csv
+Train     : 2,149 images | {'Nickel': 712, 'Penny': 864, 'Quarter': 573}
+Validation: 461 images | {'Nickel': 153, 'Penny': 185, 'Quarter': 123}
+Test      : 459 images | {'Nickel': 152, 'Penny': 185, 'Quarter': 122}
+Epoch 01/15 | train loss 0.6038, acc 0.7520 | val loss 0.6124, acc 0.7527
+Epoch 02/15 | train loss 0.4683, acc 0.8436 | val loss 0.4309, acc 0.8525
+Epoch 03/15 | train loss 0.3830, acc 0.8660 | val loss 0.9600, acc 0.7549
+Epoch 04/15 | train loss 0.3760, acc 0.8683 | val loss 0.4215, acc 0.8460
+Epoch 05/15 | train loss 0.3382, acc 0.8809 | val loss 0.2594, acc 0.9067
+Epoch 06/15 | train loss 0.3256, acc 0.8855 | val loss 0.3460, acc 0.8829
+Epoch 07/15 | train loss 0.3242, acc 0.8790 | val loss 0.5348, acc 0.7961
+Epoch 08/15 | train loss 0.2665, acc 0.9060 | val loss 0.3355, acc 0.8872
+Epoch 09/15 | train loss 0.2558, acc 0.9144 | val loss 0.3493, acc 0.8764
+Epoch 10/15 | train loss 0.2457, acc 0.9130 | val loss 0.5620, acc 0.7766
+Epoch 11/15 | train loss 0.2742, acc 0.9041 | val loss 0.2766, acc 0.9002
+Epoch 12/15 | train loss 0.2446, acc 0.9186 | val loss 0.2058, acc 0.9328
+Epoch 13/15 | train loss 0.2216, acc 0.9302 | val loss 0.1933, acc 0.9349
+Epoch 14/15 | train loss 0.2222, acc 0.9204 | val loss 0.2690, acc 0.9046
+Epoch 15/15 | train loss 0.1917, acc 0.9321 | val loss 0.1493, acc 0.9479
+
+Final test results (best validation checkpoint)
+Test loss: 0.1437
+Test accuracy: 0.9455
+Confusion matrix (rows=actual, columns=predicted):
+                Penny    Nickel   Quarter
+       Penny      171         7         7
+      Nickel        2       150         0
+     Quarter        4         5       113
