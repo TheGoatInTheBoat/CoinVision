@@ -1,5 +1,5 @@
 {
-  "checkpoint": "C:\\Users\\goatm\\OneDrive\\Desktop\\! CoinVision - RCOS\\CoinVision\\models\\coin_classifier_seed102.pth",
+  "checkpoint": "C:\\Users\\goatm\\OneDrive\\Desktop\\! CoinVision - RCOS\\CoinVision\\models\\coin_classifier_seed103.pth",
   "image_size": 280,
   "evaluation_resize_to": [
     280,
@@ -16,18 +16,18 @@
   "confusion_matrix_rows_actual_columns_predicted": [
     [
       1,
-      6,
-      9
+      0,
+      15
     ],
     [
       0,
-      14,
-      0
+      13,
+      1
     ],
     [
       0,
-      16,
-      0
+      15,
+      1
     ]
   ],
   "per_class": {
@@ -38,16 +38,16 @@
       "precision": 1.0
     },
     "Nickel": {
-      "correct": 14,
+      "correct": 13,
       "total": 14,
-      "accuracy": 1.0,
-      "precision": 0.3888888888888889
+      "accuracy": 0.9285714285714286,
+      "precision": 0.4642857142857143
     },
     "Quarter": {
-      "correct": 0,
+      "correct": 1,
       "total": 16,
-      "accuracy": 0.0,
-      "precision": 0.0
+      "accuracy": 0.0625,
+      "precision": 0.058823529411764705
     }
   },
   "note": "Obverse and reverse images from the same physical coin are paired observations, not independent coins."
