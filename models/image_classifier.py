@@ -17,7 +17,7 @@ from torch import nn
 from torch.utils.data import DataLoader, Dataset
 from torchvision import transforms
 
-SEED = 105
+SEED = 77
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 DATASET_ROOT = REPO_ROOT / "datasets" / "US Coins - Kaggle"
@@ -37,9 +37,9 @@ NUM_WORKERS = 0  # Safe default for Windows.
 CLASSES = ["Penny", "Nickel", "Quarter"]
 CLASS_TO_INDEX = {name: i for i, name in enumerate(CLASSES)}
 RESIZED_CATEGORY_DIRS = {
-    "Jefferson Nickels, 1938-Date SIZE=512 Cleaned": "Jefferson Nickels, 1938-Date SIZE=512 Cleaned, random_bg",
-    "Lincoln Cents, 1909-Date SIZE=512 Cleaned": "Lincoln Cents, 1909-Date SIZE=512 Cleaned, random_bg",
-    "Washington Quarters, 1932-1998 SIZE=512 Cleaned": "Washington Quarters, 1932-1998 SIZE=512 Cleaned, random_bg",
+    "Jefferson Nickels, 1938-Date SIZE=512 Cleaned": "Jefferson Nickels, 1938-Date SIZE=512 Cleaned, uniform_bg",
+    "Lincoln Cents, 1909-Date SIZE=512 Cleaned": "Lincoln Cents, 1909-Date SIZE=512 Cleaned, uniform_bg",
+    "Washington Quarters, 1932-1998 SIZE=512 Cleaned": "Washington Quarters, 1932-1998 SIZE=512 Cleaned, uniform_bg",
 }
 
 
