@@ -29,7 +29,7 @@ IMAGE_ROOT = (
     / "coins"
 )
 
-DEFAULT_CHECKPOINT = MODEL_DIR / "coin_classifier_seed77.pth"
+DEFAULT_CHECKPOINT = MODEL_DIR / "coin_classifier_seed100.pth"
 
 # Every input image is resized to this square dimension before inference.
 # Images are only resized in memory, not computer files
@@ -40,9 +40,9 @@ OUTPUT_JSON = MODEL_DIR / "real_world_metrics.json"
 
 # Folder names mapped to the class labels used by the model.
 FOLDER_LABELS = {
-    "Pennies - manual zoom": "Penny",
-    "Nickels - manual zoom": "Nickel",
-    "Quarters - manual zoom": "Quarter",
+    "Pennies - manual zoom, uniform_bg": "Penny",
+    "Nickels - manual zoom, uniform_bg": "Nickel",
+    "Quarters - manual zoom, uniform_bg": "Quarter",
 }
 
 IMAGE_EXTENSIONS = {".jpg", ".jpeg", ".png"}
@@ -115,7 +115,7 @@ def get_images() -> list[dict]:
 
     images = []
 
-    for folder_name in ("Pennies - manual zoom", "Nickels - manual zoom", "Quarters - manual zoom"):
+    for folder_name in ("Pennies - manual zoom, uniform_bg", "Nickels - manual zoom, uniform_bg", "Quarters - manual zoom, uniform_bg"):
         folder = IMAGE_ROOT / folder_name
 
         if not folder.is_dir():
@@ -135,9 +135,9 @@ def get_images() -> list[dict]:
 
             # Check that the filename's denomination agrees with its folder.
             expected_folder = {
-                "Penny": "Pennies - manual zoom",
-                "Nickel": "Nickels - manual zoom",
-                "Quarter": "Quarters - manual zoom",
+                "Penny": "Pennies - manual zoom, uniform_bg",
+                "Nickel": "Nickels - manual zoom, uniform_bg",
+                "Quarter": "Quarters - manual zoom, uniform_bg",
             }[denomination]
 
             if folder_name != expected_folder:

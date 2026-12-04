@@ -1,0 +1,77 @@
+=== CHECKPOINT METADATA ===
+Checkpoint keys: dict_keys(['model_state_dict', 'classes', 'image_size', 'seed', 'epoch', 'validation_accuracy'])
+Saved classes: ['Penny', 'Nickel', 'Quarter']
+Saved image size: 280
+CoinVision real-world evaluation
+Device: cpu
+Checkpoint: C:\Users\goatm\OneDrive\Desktop\! CoinVision - RCOS\CoinVision\models\coin_classifier_seed77.pth
+Training image size: 280 x 280
+Evaluation resize: 280 x 280
+Image directory: C:\Users\goatm\OneDrive\Desktop\! CoinVision - RCOS\CoinVision\datasets\US Coins - Local\coins
+Images found: 46
+CORRECT | Actual: Penny   | Predicted: Penny   | Confidence: 86.6% | Pennies - manual zoom, uniform_bg\p1-obv-1998-mint=D.jpeg
+CORRECT | Actual: Penny   | Predicted: Penny   | Confidence: 60.3% | Pennies - manual zoom, uniform_bg\p1-rev-1998-mint=D.jpeg
+CORRECT | Actual: Penny   | Predicted: Penny   | Confidence: 93.7% | Pennies - manual zoom, uniform_bg\p2-obv-1992-mint=X.jpeg
+WRONG   | Actual: Penny   | Predicted: Quarter | Confidence: 93.8% | Pennies - manual zoom, uniform_bg\p2-rev-1992-mint=X.jpeg
+CORRECT | Actual: Penny   | Predicted: Penny   | Confidence: 82.3% | Pennies - manual zoom, uniform_bg\p3-obv-2001-mint=X.jpeg
+CORRECT | Actual: Penny   | Predicted: Penny   | Confidence: 69.5% | Pennies - manual zoom, uniform_bg\p3-rev-2001-mint=X.jpeg
+CORRECT | Actual: Penny   | Predicted: Penny   | Confidence: 61.3% | Pennies - manual zoom, uniform_bg\p4-obv-1980-mint=X.jpeg
+CORRECT | Actual: Penny   | Predicted: Penny   | Confidence: 59.8% | Pennies - manual zoom, uniform_bg\p4-rev-1980-mint=X.jpeg
+CORRECT | Actual: Penny   | Predicted: Penny   | Confidence: 87.4% | Pennies - manual zoom, uniform_bg\p5-obv-2015-mint=X.jpeg
+CORRECT | Actual: Penny   | Predicted: Penny   | Confidence: 79.7% | Pennies - manual zoom, uniform_bg\p5-rev-2015-mint=X.jpeg
+CORRECT | Actual: Penny   | Predicted: Penny   | Confidence: 84.8% | Pennies - manual zoom, uniform_bg\p6-obv-1998-mint=X.jpeg
+CORRECT | Actual: Penny   | Predicted: Penny   | Confidence: 57.6% | Pennies - manual zoom, uniform_bg\p6-rev-1998-mint=X.jpeg
+CORRECT | Actual: Penny   | Predicted: Penny   | Confidence: 78.0% | Pennies - manual zoom, uniform_bg\p7-obv-1981-mint=X.jpeg
+CORRECT | Actual: Penny   | Predicted: Penny   | Confidence: 57.3% | Pennies - manual zoom, uniform_bg\p7-rev-1981-mint=X.jpeg
+CORRECT | Actual: Penny   | Predicted: Penny   | Confidence: 92.2% | Pennies - manual zoom, uniform_bg\p8-obv-1995-mint=X.jpeg
+WRONG   | Actual: Penny   | Predicted: Nickel  | Confidence: 63.5% | Pennies - manual zoom, uniform_bg\p8-rev-1995-mint=X.jpeg
+CORRECT | Actual: Nickel  | Predicted: Nickel  | Confidence: 99.2% | Nickels - manual zoom, uniform_bg\n1-obv-2018-mint=P.jpeg
+CORRECT | Actual: Nickel  | Predicted: Nickel  | Confidence: 99.8% | Nickels - manual zoom, uniform_bg\n1-rev-2018-mint=P.jpeg
+CORRECT | Actual: Nickel  | Predicted: Nickel  | Confidence: 98.5% | Nickels - manual zoom, uniform_bg\n2-obv-2018-mint=P.jpeg
+CORRECT | Actual: Nickel  | Predicted: Nickel  | Confidence: 96.7% | Nickels - manual zoom, uniform_bg\n2-rev-2018-mint=P.jpeg
+CORRECT | Actual: Nickel  | Predicted: Nickel  | Confidence: 98.3% | Nickels - manual zoom, uniform_bg\n3-obv-2017-mint=P.jpeg
+CORRECT | Actual: Nickel  | Predicted: Nickel  | Confidence: 99.2% | Nickels - manual zoom, uniform_bg\n3-rev-2017-mint=P.jpeg
+CORRECT | Actual: Nickel  | Predicted: Nickel  | Confidence: 98.8% | Nickels - manual zoom, uniform_bg\n4-obv-1990-mint=P.jpeg
+CORRECT | Actual: Nickel  | Predicted: Nickel  | Confidence: 98.9% | Nickels - manual zoom, uniform_bg\n4-rev-1990-mint=P.jpeg
+CORRECT | Actual: Nickel  | Predicted: Nickel  | Confidence: 97.8% | Nickels - manual zoom, uniform_bg\n5-obv-1995-mint=P.jpeg
+CORRECT | Actual: Nickel  | Predicted: Nickel  | Confidence: 99.1% | Nickels - manual zoom, uniform_bg\n5-rev-1995-mint=P.jpeg
+CORRECT | Actual: Nickel  | Predicted: Nickel  | Confidence: 99.4% | Nickels - manual zoom, uniform_bg\n6-obv-2003-mint=P.jpeg
+CORRECT | Actual: Nickel  | Predicted: Nickel  | Confidence: 99.4% | Nickels - manual zoom, uniform_bg\n6-rev-2003-mint=P.jpeg
+CORRECT | Actual: Nickel  | Predicted: Nickel  | Confidence: 99.0% | Nickels - manual zoom, uniform_bg\n7-obv-1993-mint=D.jpeg
+CORRECT | Actual: Nickel  | Predicted: Nickel  | Confidence: 99.6% | Nickels - manual zoom, uniform_bg\n7-rev-1993-mint=D.jpeg
+WRONG   | Actual: Quarter | Predicted: Nickel  | Confidence: 98.0% | Quarters - manual zoom, uniform_bg\q1-obv-2006-mint=D.jpeg
+WRONG   | Actual: Quarter | Predicted: Nickel  | Confidence: 97.8% | Quarters - manual zoom, uniform_bg\q1-rev-2006-mint=D.jpeg
+WRONG   | Actual: Quarter | Predicted: Nickel  | Confidence: 99.1% | Quarters - manual zoom, uniform_bg\q2-obv-1973-mint=X.jpeg
+WRONG   | Actual: Quarter | Predicted: Nickel  | Confidence: 99.8% | Quarters - manual zoom, uniform_bg\q2-rev-1973-mint=X.jpeg
+WRONG   | Actual: Quarter | Predicted: Nickel  | Confidence: 97.8% | Quarters - manual zoom, uniform_bg\q3-obv-2021-mint=P.jpeg
+WRONG   | Actual: Quarter | Predicted: Nickel  | Confidence: 99.6% | Quarters - manual zoom, uniform_bg\q3-rev-2021-mint=P.jpeg
+WRONG   | Actual: Quarter | Predicted: Nickel  | Confidence: 98.1% | Quarters - manual zoom, uniform_bg\q4-obv-2002-mint=P.jpeg
+WRONG   | Actual: Quarter | Predicted: Nickel  | Confidence: 98.3% | Quarters - manual zoom, uniform_bg\q4-rev-2002-mint=P.jpeg
+WRONG   | Actual: Quarter | Predicted: Nickel  | Confidence: 98.1% | Quarters - manual zoom, uniform_bg\q5-obv-2020-mint=P.jpeg
+WRONG   | Actual: Quarter | Predicted: Nickel  | Confidence: 99.8% | Quarters - manual zoom, uniform_bg\q5-rev-2020-mint=P.jpeg
+WRONG   | Actual: Quarter | Predicted: Nickel  | Confidence: 95.8% | Quarters - manual zoom, uniform_bg\q6-obv-1989-mint=P.jpeg
+WRONG   | Actual: Quarter | Predicted: Nickel  | Confidence: 92.4% | Quarters - manual zoom, uniform_bg\q6-rev-1989-mint=P.jpeg
+WRONG   | Actual: Quarter | Predicted: Nickel  | Confidence: 91.5% | Quarters - manual zoom, uniform_bg\q7-obv-1966-mint=X.jpeg
+WRONG   | Actual: Quarter | Predicted: Nickel  | Confidence: 98.1% | Quarters - manual zoom, uniform_bg\q7-rev-1966-mint=X.jpeg
+WRONG   | Actual: Quarter | Predicted: Nickel  | Confidence: 97.7% | Quarters - manual zoom, uniform_bg\q8-obv-2005-mint=P.jpeg
+WRONG   | Actual: Quarter | Predicted: Nickel  | Confidence: 98.0% | Quarters - manual zoom, uniform_bg\q8-rev-2005-mint=P.jpeg
+
+=== REAL-WORLD RESULTS ===
+Correct: 28/46
+Accuracy: 60.87%
+
+Per-denomination results:
+  Penny  : 14/16 (87.50%)
+  Nickel : 14/14 (100.00%)
+  Quarter: 0/16 (0.00%)
+
+Confusion matrix (rows=actual, columns=predicted):
+                Penny    Nickel   Quarter
+       Penny       14         1         1
+      Nickel        0        14         0
+     Quarter        0        16         0
+
+ANALYSIS:
+Surprisingly, the per-denomination results did not change from the [seed 77 post-pruning uniform background with normal real-world input] images to the [seed 77 post-pruning uniform background with white background real-world input] images.
+
+Notably, confidence estimates did increase for most if not all CORRECT predictions. Unfortunately, most WRONG predictions also showed an increase in confidence. The primary problem with the current model is its tendency to confidently categorize quarters as nickels. I will investigate a few more seeds to see if the results themselves change. 
